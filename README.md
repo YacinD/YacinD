@@ -1,10 +1,8 @@
-![header](https://capsule-render.vercel.app/api?type=waving&color=0:FF9900,100:0078D4&height=180&section=header&text=Yacin%20Djama&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=DevOps%20Engineer&descAlignY=58&descSize=18)
-
+![header](https://capsule-render.vercel.app/api?type=waving&color=0:FF9900,100:0078D4&height=180&section=header&text=Yacin%20Djama&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=AWS%20and%20Azure%20DevOps%20Engineer&descAlignY=58&descSize=18)
 
 <p align="center">
 <img src="https://komarev.com/ghpvc/?username=Yacin&label=Profile%20views&color=red&style=flat" />
 </p>
-
 
 <p align="center">
 <a href="mailto:Yacin.Djama@hotmail.com">
