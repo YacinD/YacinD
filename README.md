@@ -31,3 +31,5 @@
 | Project | What It Does |
 |---|---|
 | [Memos Fargate Deployment](https://github.com/YacinD/Fargate-Memos-Deployment) | Zero-to-HTTPS on Fargate: custom VPC → ALB → ECS → ACM → Route 53, no public IPs on the task. Built ClickOps-first as a reference architecture, now being rebuilt in Terraform. |
+
+![footer](https://capsule-render.vercel.app/api?type=waving&color=0:FF9900,100:0078D4&height=100&section=footer&animation=fadeIn)
