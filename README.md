@@ -1,8 +1,5 @@
 ![header](https://capsule-render.vercel.app/api?type=waving&color=0:FF9900,100:0078D4&height=180&section=header&text=Yacin%20Djama&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=DevOps%20Engineer&descAlignY=58&descSize=18)
 
-<h1 align="center">Hey there! My name is Yacin</h1>
-<h3 align="center"> Devops Engineer
-</h3>
 
 <p align="center">
 <img src="https://komarev.com/ghpvc/?username=Yacin&label=Profile%20views&color=red&style=flat" />
