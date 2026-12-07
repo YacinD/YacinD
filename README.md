@@ -1,6 +1,7 @@
 <div align="center">
 
-![header](https://capsule-render.vercel.app/api?type=waving&color=0:0078D4,100:003A75&height=180&section=header&text=Yacin%20Djama&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=%20%20%20DevOps%20Engineer&descAlignY=58&descSize=18)
+![header](https://capsule-render.vercel.app/api?type=waving&color=0:F6E0BF,100:E0B887&height=180&section=header&text=Yacin%20Djama&fontSize=52&fontColor=3B2F27&fontAlignY=38&desc=%20%20%20DevOps%20Engineer&descAlignY=58&descSize=18&descColor=5A4A3F)
+</div>
 
 <p align="center">
   <a href="https://skillicons.dev">
@@ -25,6 +26,6 @@
 
 <div align="center">
 
-![footer](https://capsule-render.vercel.app/api?type=waving&color=0:0078D4,100:003A75&height=100&section=footer&animation=fadeIn)
+![footer](https://capsule-render.vercel.app/api?type=waving&color=0:F6E0BF,100:E0B887&height=100&section=footer&animation=fadeIn)
 
 </div>
